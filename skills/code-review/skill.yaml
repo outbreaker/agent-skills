@@ -1,0 +1,7 @@
+name: code-review
+version: 0.1.0
+title: Code Review
+description: Independent review of a change against acceptance criteria, bugs and security.
+agents: [bo, gemini, openrouter, coder-local]
+tools: [github]
+permissions: []

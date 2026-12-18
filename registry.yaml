@@ -1,0 +1,26 @@
+# Index of skills. Projects pin name+version.
+skills:
+  - name: multi-agent-collaboration
+    version: 0.1.0
+    path: skills/multi-agent-collaboration
+    agents: [bo]
+  - name: project-planning
+    version: 0.1.0
+    path: skills/project-planning
+    agents: [bo, gemini, openrouter]
+  - name: implementation-step
+    version: 0.1.0
+    path: skills/implementation-step
+    agents: [bo, coder-local]
+  - name: code-review
+    version: 0.1.0
+    path: skills/code-review
+    agents: [bo, gemini, openrouter, coder-local]
+  - name: verify-pr-fix-on-preview
+    version: 0.1.0
+    path: skills/verify-pr-fix-on-preview
+    agents: [bo]
+  - name: guided-terminal-setup
+    version: 0.1.0
+    path: skills/guided-terminal-setup
+    agents: [bo]

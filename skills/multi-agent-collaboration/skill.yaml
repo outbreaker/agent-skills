@@ -1,0 +1,7 @@
+name: multi-agent-collaboration
+version: 0.1.0
+title: Multi-Agent Collaboration
+description: Bo orchestrates external models and the local agent with bounded roles and verified synthesis.
+agents: [bo]
+tools: []
+permissions: []

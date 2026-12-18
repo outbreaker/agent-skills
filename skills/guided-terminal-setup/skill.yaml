@@ -1,0 +1,7 @@
+name: guided-terminal-setup
+version: 0.1.0
+title: Guide a Terminal Setup on the User's Own Machine
+description: Step-by-step terminal guidance on outbreaker's hardware, explaining each block before and after.
+agents: [bo]
+tools: []
+permissions: []

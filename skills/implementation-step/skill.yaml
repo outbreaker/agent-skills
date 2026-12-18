@@ -1,0 +1,7 @@
+name: implementation-step
+version: 0.1.0
+title: Implementation Step
+description: Implement one issue or queued step with tests and evidence.
+agents: [bo, coder-local]
+tools: [github]
+permissions: []

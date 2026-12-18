@@ -1,0 +1,7 @@
+name: verify-pr-fix-on-preview
+version: 0.1.0
+title: Verify a Pull Request Fix on Its Preview
+description: Verify a fix on the PR preview, incl. mobile, before calling it merge-ready.
+agents: [bo]
+tools: []
+permissions: []
