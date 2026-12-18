@@ -1,0 +1,7 @@
+name: frontend-development
+version: 0.1.0
+title: Frontend Development
+description: Browser UI — semantic HTML, WCAG 2.2 AA, Core Web Vitals budgets, preview-verified changes.
+agents: [bo, coder-local, gemini, openrouter]
+tools: [github]
+permissions: []

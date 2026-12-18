@@ -1,0 +1,7 @@
+name: software-development
+version: 0.1.0
+title: Software Development
+description: General developer role — clean code, SOLID, small verifiable changes with tests.
+agents: [bo, coder-local, gemini, openrouter]
+tools: [github]
+permissions: []

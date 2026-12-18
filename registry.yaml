@@ -24,3 +24,55 @@ skills:
     version: 0.1.0
     path: skills/guided-terminal-setup
     agents: [bo]
+  - name: requirements-engineering
+    version: 0.1.0
+    path: skills/requirements-engineering
+    agents: [bo, gemini, openrouter, coder-local]
+  - name: software-architecture
+    version: 0.1.0
+    path: skills/software-architecture
+    agents: [bo, gemini, openrouter, coder-local]
+  - name: api-design
+    version: 0.1.0
+    path: skills/api-design
+    agents: [bo, gemini, openrouter, coder-local]
+  - name: security-review
+    version: 0.1.0
+    path: skills/security-review
+    agents: [bo, gemini, openrouter, coder-local]
+  - name: software-development
+    version: 0.1.0
+    path: skills/software-development
+    agents: [bo, coder-local, gemini, openrouter]
+  - name: backend-development
+    version: 0.1.0
+    path: skills/backend-development
+    agents: [bo, coder-local, gemini, openrouter]
+  - name: frontend-development
+    version: 0.1.0
+    path: skills/frontend-development
+    agents: [bo, coder-local, gemini, openrouter]
+  - name: database-design
+    version: 0.1.0
+    path: skills/database-design
+    agents: [bo, coder-local, gemini, openrouter]
+  - name: test-architecture
+    version: 0.1.0
+    path: skills/test-architecture
+    agents: [bo, gemini, openrouter]
+  - name: test-development
+    version: 0.1.0
+    path: skills/test-development
+    agents: [bo, coder-local, gemini]
+  - name: ui-ux-design
+    version: 0.1.0
+    path: skills/ui-ux-design
+    agents: [bo, gemini, openrouter]
+  - name: devops-platform
+    version: 0.1.0
+    path: skills/devops-platform
+    agents: [bo, gemini, coder-local]
+  - name: technical-documentation
+    version: 0.1.0
+    path: skills/technical-documentation
+    agents: [bo, gemini, coder-local]

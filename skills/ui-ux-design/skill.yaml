@@ -1,0 +1,7 @@
+name: ui-ux-design
+version: 0.1.0
+title: UI/UX Design
+description: Design and review interfaces for usability and WCAG 2.2 AA accessibility.
+agents: [bo, gemini, openrouter]
+tools: [github]
+permissions: []

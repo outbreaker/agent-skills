@@ -1,0 +1,7 @@
+name: database-design
+version: 0.1.0
+title: Database Design
+description: Schemas, indexes, transactions and zero-downtime migrations with measured evidence.
+agents: [bo, gemini, openrouter, coder-local]
+tools: [github]
+permissions: []

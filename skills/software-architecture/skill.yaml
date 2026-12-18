@@ -1,0 +1,7 @@
+name: software-architecture
+version: 0.1.0
+title: Software Architecture
+description: Structure, boundaries and trade-off decisions with arc42, C4 and ADRs before implementation.
+agents: [bo, gemini, openrouter, coder-local]
+tools: [github]
+permissions: []

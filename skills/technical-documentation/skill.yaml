@@ -1,0 +1,7 @@
+name: technical-documentation
+version: 0.1.0
+title: Technical Documentation
+description: Docs-as-code with Diataxis structure, ADRs and tested API references.
+agents: [bo, gemini, coder-local]
+tools: [github]
+permissions: []
