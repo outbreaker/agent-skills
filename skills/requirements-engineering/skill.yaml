@@ -1,7 +1,7 @@
 name: requirements-engineering
-version: 0.1.0
+version: 0.2.0
 title: Requirements Engineering
 description: Elicit, structure and validate testable requirements (IREB/CPRE, INVEST, acceptance criteria).
-agents: [bo, gemini, openrouter, coder-local]
+agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
 tools: [github]
 permissions: []

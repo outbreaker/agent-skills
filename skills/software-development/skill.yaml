@@ -1,7 +1,7 @@
 name: software-development
-version: 0.1.0
+version: 0.2.0
 title: Software Development
 description: General developer role — clean code, SOLID, small verifiable changes with tests.
-agents: [bo, coder-local, gemini, openrouter]
+agents: [bo, coder-local, gemini, openrouter, groq, nvidia, cloudflare]
 tools: [github]
 permissions: []

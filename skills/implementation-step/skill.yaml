@@ -1,7 +1,7 @@
 name: implementation-step
-version: 0.1.0
+version: 0.2.0
 title: Implementation Step
 description: Implement one issue or queued step with tests and evidence.
-agents: [bo, coder-local]
+agents: [bo, coder-local, groq, nvidia, cloudflare]
 tools: [github]
 permissions: []

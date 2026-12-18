@@ -1,7 +1,7 @@
 name: backend-development
-version: 0.1.0
+version: 0.2.0
 title: Backend Development
 description: APIs and services — contract-first, OWASP-aware authz, idempotency, Twelve-Factor, observability.
-agents: [bo, coder-local, gemini, openrouter]
+agents: [bo, coder-local, gemini, openrouter, groq, nvidia, cloudflare]
 tools: [github]
 permissions: []

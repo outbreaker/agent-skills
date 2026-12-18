@@ -34,4 +34,6 @@ their own work.
   and production merges unless scoped autonomy was granted.
 - `coder-local` works asynchronously step by step with one role
   skill as context; prompts stay compact. Gemini/OpenRouter are the
-  independent reviewers; Bo orchestrates and verifies.
+  independent reviewers; Groq is the fast challenger for compact
+  reviews, NVIDIA NIM adds other model families, Cloudflare Workers
+  AI is the reserve. Bo orchestrates and verifies.
