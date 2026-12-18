@@ -5,17 +5,17 @@ skills:
     path: skills/multi-agent-collaboration
     agents: [bo]
   - name: project-planning
-    version: 0.1.0
+    version: 0.2.0
     path: skills/project-planning
-    agents: [bo, gemini, openrouter]
+    agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
   - name: implementation-step
-    version: 0.1.0
+    version: 0.2.0
     path: skills/implementation-step
-    agents: [bo, coder-local]
+    agents: [bo, coder-local, groq, nvidia, cloudflare]
   - name: code-review
-    version: 0.1.0
+    version: 0.2.0
     path: skills/code-review
-    agents: [bo, gemini, openrouter, coder-local]
+    agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
   - name: verify-pr-fix-on-preview
     version: 0.1.0
     path: skills/verify-pr-fix-on-preview
@@ -24,3 +24,55 @@ skills:
     version: 0.1.0
     path: skills/guided-terminal-setup
     agents: [bo]
+  - name: requirements-engineering
+    version: 0.2.0
+    path: skills/requirements-engineering
+    agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
+  - name: software-architecture
+    version: 0.2.0
+    path: skills/software-architecture
+    agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
+  - name: api-design
+    version: 0.2.0
+    path: skills/api-design
+    agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
+  - name: security-review
+    version: 0.2.0
+    path: skills/security-review
+    agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
+  - name: software-development
+    version: 0.2.0
+    path: skills/software-development
+    agents: [bo, coder-local, gemini, openrouter, groq, nvidia, cloudflare]
+  - name: backend-development
+    version: 0.2.0
+    path: skills/backend-development
+    agents: [bo, coder-local, gemini, openrouter, groq, nvidia, cloudflare]
+  - name: frontend-development
+    version: 0.2.0
+    path: skills/frontend-development
+    agents: [bo, coder-local, gemini, openrouter, groq, nvidia, cloudflare]
+  - name: database-design
+    version: 0.2.0
+    path: skills/database-design
+    agents: [bo, coder-local, gemini, openrouter, groq, nvidia, cloudflare]
+  - name: test-architecture
+    version: 0.2.0
+    path: skills/test-architecture
+    agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
+  - name: test-development
+    version: 0.2.0
+    path: skills/test-development
+    agents: [bo, coder-local, gemini, groq, nvidia, cloudflare]
+  - name: ui-ux-design
+    version: 0.2.0
+    path: skills/ui-ux-design
+    agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
+  - name: devops-platform
+    version: 0.2.0
+    path: skills/devops-platform
+    agents: [bo, gemini, coder-local, groq, nvidia, cloudflare]
+  - name: technical-documentation
+    version: 0.2.0
+    path: skills/technical-documentation
+    agents: [bo, gemini, coder-local, groq, nvidia, cloudflare]

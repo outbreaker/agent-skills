@@ -1,0 +1,7 @@
+name: devops-platform
+version: 0.2.0
+title: DevOps / Platform
+description: CI/CD, GitOps, observability and delivery metrics for safe, fast releases.
+agents: [bo, gemini, coder-local, groq, nvidia, cloudflare]
+tools: [github]
+permissions: []

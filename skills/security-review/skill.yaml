@@ -1,0 +1,7 @@
+name: security-review
+version: 0.2.0
+title: Security Review
+description: Independent security assessment with STRIDE threat modeling and OWASP ASVS/Top 10 verification.
+agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
+tools: [github]
+permissions: []

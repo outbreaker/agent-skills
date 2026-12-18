@@ -1,0 +1,7 @@
+name: api-design
+version: 0.2.0
+title: API Design
+description: Contract-first API design with OpenAPI, HTTP semantics, RFC 9457 errors and versioning discipline.
+agents: [bo, gemini, openrouter, coder-local, groq, nvidia, cloudflare]
+tools: [github]
+permissions: []
