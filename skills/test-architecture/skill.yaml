@@ -2,6 +2,6 @@ name: test-architecture
 version: 0.1.0
 title: Test Architecture
 description: Design the test strategy: levels, risk focus, quality gates and testability requirements.
-agents: [bo, gemini, openrouter]
+agents: [bo, gemini, openrouter, coder-local]
 tools: [github]
 permissions: []

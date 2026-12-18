@@ -2,6 +2,6 @@ name: project-planning
 version: 0.1.0
 title: Project Planning
 description: Turn an idea into an approved plan with ADRs and agent-sized issues.
-agents: [bo, gemini, openrouter]
+agents: [bo, gemini, openrouter, coder-local]
 tools: [github]
 permissions: []

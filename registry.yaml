@@ -7,7 +7,7 @@ skills:
   - name: project-planning
     version: 0.1.0
     path: skills/project-planning
-    agents: [bo, gemini, openrouter]
+    agents: [bo, gemini, openrouter, coder-local]
   - name: implementation-step
     version: 0.1.0
     path: skills/implementation-step
@@ -59,7 +59,7 @@ skills:
   - name: test-architecture
     version: 0.1.0
     path: skills/test-architecture
-    agents: [bo, gemini, openrouter]
+    agents: [bo, gemini, openrouter, coder-local]
   - name: test-development
     version: 0.1.0
     path: skills/test-development
@@ -67,7 +67,7 @@ skills:
   - name: ui-ux-design
     version: 0.1.0
     path: skills/ui-ux-design
-    agents: [bo, gemini, openrouter]
+    agents: [bo, gemini, openrouter, coder-local]
   - name: devops-platform
     version: 0.1.0
     path: skills/devops-platform
